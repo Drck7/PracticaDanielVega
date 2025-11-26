@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/gradiant"
+    tools:context=".Splash">
+
+    <ImageView
+        android:id="@+id/backView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+<!--COLOCAR EN EL MANIFEST LO DE INTERNET PERMISION-->
+    <ImageView
+        android:id="@+id/LogoView"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:layout_marginTop="160dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:src="@drawable/alien_svgrepo_com"
+        app:layout_constraintTop_toTopOf="parent"
+        >
+
+    </ImageView>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="PRUEBAA"
+        android:fontFamily="@font/agbalumo"
+        android:textColor="@color/white"
+        android:textSize="60dp"
+        android:shadowDx="4"
+        android:shadowDy="4"
+        android:shadowRadius="5"
+        app:layout_constraintEnd_toEndOf="@id/LogoView"
+        app:layout_constraintStart_toStartOf="@id/LogoView"
+        app:layout_constraintTop_toBottomOf="@id/LogoView"
+        >
+
+    </TextView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
